@@ -1,0 +1,11 @@
+ID,Name,Description,Price,Weight,IsStackable,MaxStackSize,Type,ModelOffset,IconColor
+1,Iron Sword,A basic sword made of iron,100,3.5,false,1,Weapon,"0,0,0","0.7,0.7,0.7,1"
+2,Health Potion,Restores 50 HP,25,0.5,true,99,Consumable,"0,0,0","1,0,0,1"
+3,Leather Armor,Light armor made of leather,150,5.0,false,1,Armor,"0,0,0","0.6,0.4,0.2,1"
+4,Iron Ore,Raw iron ore for crafting,10,2.0,true,999,Material,"0,0,0","0.5,0.5,0.5,1"
+5,Steel Axe,A heavy axe made of steel,250,6.5,false,1,Weapon,"0,0,0","0.8,0.8,0.9,1"
+6,Mana Potion,Restores 30 MP,30,0.5,true,99,Consumable,"0,0,0","0,0,1,1"
+7,Ancient Key,A mysterious ancient key,0,0.1,false,1,Quest,"0,0,0","1,0.84,0,1"
+8,Dragon Scale,Rare material from dragons,500,1.0,true,50,Material,"0,0,0","0.2,0.8,0.2,1"
+9,Chain Mail,Medium armor with good protection,300,8.0,false,1,Armor,"0,0,0","0.4,0.4,0.5,1"
+10,Elixir,Fully restores HP and MP,200,0.8,true,10,Consumable,"0,0,0","0.5,0,0.5,1"
